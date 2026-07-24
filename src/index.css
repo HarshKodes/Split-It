@@ -109,3 +109,14 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.App.dark {
+  background-color: #222;
+  color: #fff;
+}
+
+.Hero-img {
+  width: 200px;
+  margin: 20px auto;
+  display: block;
+}
