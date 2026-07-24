@@ -1,21 +1,33 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const [dark, setDark] = useState(false)
 
   return (
-    <div className="App">
+    <div className={`App ${dark ? 'dark' : ''}`}>
       <header className="App-header">
         <img src={viteLogo} className="App-logo" alt="logo" />
-        <p>Hello Vite!</p>
+        <h1>🚀 Welcome to Split‑it Demo</h1>
+        <img src={heroImg} className="Hero-img" alt="hero" />
+
         <p>
-          <button type="button" onClick={() => setCount((count) => count + 1)}>
-            count is: {count}
+          <button type="button" onClick={() => setCount(count + 1)}>
+            You clicked {count} times
           </button>
+        </p>
+
+        <p>
+          <button type="button" onClick={() => setDark(!dark)}>
+            Toggle {dark ? 'Light' : 'Dark'} Mode
+          </button>
+        </p>
+
+        <p className="tagline">
+          Built with <strong>React + Vite</strong>
         </p>
       </header>
     </div>
